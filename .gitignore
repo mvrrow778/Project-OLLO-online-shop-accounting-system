@@ -1,0 +1,8 @@
+.env
+.venv/
+bot.sqlite3
+bot.log
+bot.pid
+__pycache__/
+*.pyc
+.DS_Store
